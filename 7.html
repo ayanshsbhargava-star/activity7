@@ -1,0 +1,74 @@
+<!--
+1) Start the HTML document with `<!DOCTYPE html>` to indicate an HTML5 page.
+
+2) Open the `<html>` tag to wrap the entire webpage.
+
+3) Inside the `<head>` section:
+   a) Add `<meta charset="utf-8">` to support special characters.
+   b) Add `<meta name="viewport" content="width=device-width">` to make the page responsive.
+   c) Set the browser tab title using `<title>replit</title>`.
+   d) Link an external CSS file using `<link href="style.css" rel="stylesheet" type="text/css" />`.
+
+4) Inside the `<body>` section:
+   a) Add a main heading `<h1>`: "Personal Details Form".
+
+5) Create a form using the `<form>` tag:
+   (This collects user input.)
+
+6) Add a Name field:
+   a) Use `<label>` to show the field name.
+   b) Use `<input type="text">` to take text input.
+   c) Use `<br>` tags to move to new lines and add spacing.
+
+7) Add an Email ID field:
+   a) Use a `<label>` for "Email ID".
+   b) Use `<input type="text">` for the email input box.
+
+8) Add a Contact Number field (hidden input):
+   a) Use a `<label>` describing it.
+   b) Use `<input type="password">` so typed characters appear hidden (dots/asterisks).
+
+9) Add Gender selection using radio buttons:
+   a) Use `<input type="radio">` so the user can select only one option.
+   b) Both radio buttons share the same `name="gender"` so they act as one group.
+   c) Add options for Female and Male.
+
+10) Add Favourite City selection using checkboxes:
+    a) Use `<input type="checkbox">` so the user can select multiple cities.
+    b) Provide options like New Delhi and Mumbai.
+
+11) Add a Submit button using `<input type="submit">`
+    to submit the form data.
+
+12) Close the `<form>`, `<body>`, and `<html>` tags to finish the document.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<h1>Personal Details Form</h1>
+<form>
+    <label>Name</label>
+    <input type="text" id="name"><br>
+<label>E-mail Id</label>
+<input type="text" id="E-mail Id"><br>
+    <label>E-mail Id</label>
+    <input type="text" id="E-mail Id"><br>
+    <label>Contact Number</label>
+    <input type="password" id="password"><br>
+    <label>Gender</label>
+    <input type="radio" id = "male" name = "gender" value = "male" >Male
+    <input type="radio" id="female" name="gender" value="female">Female<br>
+    <label>Favourite City</label><br>
+    <input type="checkbox" id="Delhi" name="City" value="Delhi">Delhi<br>
+    <input type="checkbox" id="Mumbai" name="City" value="Mumbai">Mumbai<br>
+    <button>Submit</button>
+
+
+</form>
+</body>
+</html>
